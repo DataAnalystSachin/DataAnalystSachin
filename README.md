@@ -3,7 +3,9 @@
   <img src="header-light.svg" width="100%" alt="Sachin Jangir. Excel automation developer at Skill Course.">
 </picture>
 
-I'm an Excel automation developer from Rajasthan, India. I work at [Skill Course](https://skillcourse.in/), where my main project is **XLBooster**, an Excel add-in that turns repetitive work into one-click tools.
+**Excel Automation Developer at [Skill Course](https://skillcourse.in/) | Working on XLBooster**
+
+I'm from Rajasthan, India, and I turn repetitive Excel work into one-click tools.
 
 **[Portfolio](https://dataanalystsachin.github.io/sachinjangir.com/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/sachin67/)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/sachinjangir6758)**
 
@@ -11,7 +13,7 @@ I'm an Excel automation developer from Rajasthan, India. I work at [Skill Course
 
 <a href="https://xlbooster.com/"><img src="https://dataanalystsachin.github.io/sachinjangir.com/assets/products/xlbooster.jpg" width="100%" alt="XLBooster website"></a>
 
-An Excel add-in for Excel operators, MIS executives and data analysts. I created it under the guidance of **Satish Dhawale Sir**, Founder and CEO of Skill Course, and I'm still actively working on it.
+An Excel add-in for Excel operators, MIS executives and data analysts. I work on its development at Skill Course, under the guidance of **Satish Dhawale Sir**, Founder and CEO.
 
 <img src="https://dataanalystsachin.github.io/sachinjangir.com/assets/products/xlbooster-ribbon.png" width="100%" alt="The XLBooster tab in the Excel ribbon">
 
@@ -32,7 +34,7 @@ An Excel add-in for Excel operators, MIS executives and data analysts. I created
   <tr>
     <td width="50%"><a href="https://dataanalystsachin.github.io/sachinjangir.com/#products"><img src="https://dataanalystsachin.github.io/sachinjangir.com/assets/products/pdf-editor-pro-light.jpg" alt="PDF Editor Pro home screen"></a></td>
     <td width="50%" valign="top">
-      <p>An EXE-based Windows app I created to view, edit, sign, convert and protect PDFs, with OCR and Screen Text. Files stay on the user's computer.</p>
+      <p>My own project: an EXE-based Windows app to view, edit, sign, convert and protect PDFs, with OCR and Screen Text. Files stay on the user's computer.</p>
       <p>Built on open-source PDF technology.</p>
       <p><a href="https://dataanalystsachin.github.io/sachinjangir.com/#contact"><b>Ask for a demo</b></a></p>
     </td>
