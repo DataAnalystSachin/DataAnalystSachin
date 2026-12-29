@@ -11,7 +11,7 @@ I'm from Rajasthan, India, and I turn repetitive Excel work into one-click tools
 
 ## XLBooster
 
-<a href="https://xlbooster.com/"><img src="https://dataanalystsachin.github.io/sachinjangir.com/assets/products/xlbooster.jpg" width="100%" alt="XLBooster website"></a>
+<a href="https://xlbooster.com/"><img src="xlbooster.jpg" width="100%" alt="XLBooster, an Excel add-in for repetitive office work"></a>
 
 An Excel add-in for Excel operators, MIS executives and data analysts. I work on its development at Skill Course, under the guidance of **Satish Dhawale Sir**, Founder and CEO.
 
@@ -26,7 +26,7 @@ An Excel add-in for Excel operators, MIS executives and data analysts. I work on
 | **Data control** | Validation, protection, sheet management and duplicate prevention |
 | **Free to start** | A free Basic plan, with Pro tools in the paid plans |
 
-**[Visit xlbooster.com](https://xlbooster.com/)** &nbsp;·&nbsp; **[Watch the demo](https://www.youtube.com/watch?v=xx4ACFGNjwY)**
+**[Visit xlbooster.com](https://xlbooster.com/)** &nbsp;·&nbsp; **[Watch the demo](https://www.youtube.com/watch?v=Zykv4eaVzcQ)**
 
 ## PDF Editor Pro
 
