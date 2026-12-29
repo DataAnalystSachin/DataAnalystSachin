@@ -11,11 +11,11 @@ I'm from Rajasthan, India, and I turn repetitive Excel work into one-click tools
 
 ## XLBooster
 
-<a href="https://xlbooster.com/"><img src="xlbooster.jpg" width="100%" alt="XLBooster, an Excel add-in for repetitive office work"></a>
+<a href="https://xlbooster.com/"><img src="xlbooster.svg" width="100%" alt="XLBooster, an Excel add-in for repetitive office work"></a>
 
 An Excel add-in for Excel operators, MIS executives and data analysts. I work on its development at Skill Course, under the guidance of **Satish Dhawale Sir**, Founder and CEO.
 
-<img src="https://dataanalystsachin.github.io/sachinjangir.com/assets/products/xlbooster-ribbon.png" width="100%" alt="The XLBooster tab in the Excel ribbon">
+<a href="https://dataanalystsachin.github.io/sachinjangir.com/#products"><img src="ribbon.svg" width="100%" alt="The XLBooster tab in the Excel ribbon and what its groups do"></a>
 
 | Feature | What it does |
 | :-- | :-- |
@@ -30,18 +30,16 @@ An Excel add-in for Excel operators, MIS executives and data analysts. I work on
 
 ## PDF Editor Pro
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://dataanalystsachin.github.io/sachinjangir.com/#products"><img src="https://dataanalystsachin.github.io/sachinjangir.com/assets/products/pdf-editor-pro-light.jpg" alt="PDF Editor Pro home screen"></a></td>
-    <td width="50%" valign="top">
-      <p>My own project: an EXE-based Windows app to view, edit, sign, convert and protect PDFs, with OCR and Screen Text. Files stay on the user's computer.</p>
-      <p>Built on open-source PDF technology.</p>
-      <p><a href="https://dataanalystsachin.github.io/sachinjangir.com/#contact"><b>Ask for a demo</b></a></p>
-    </td>
-  </tr>
-</table>
+<a href="https://dataanalystsachin.github.io/sachinjangir.com/#products"><img src="pdf-editor-pro.svg" width="100%" alt="PDF Editor Pro home screen in the light and dark theme"></a>
+
+My own project: an EXE-based Windows app to view, edit, sign, convert and protect PDFs, with OCR and Screen Text. Files stay on the user's computer. Built on open-source PDF technology.
+
+**[Ask for a demo](https://dataanalystsachin.github.io/sachinjangir.com/#contact)**
 
 ## Power BI dashboards
+
+<a href="https://dataanalystsachin.github.io/sachinjangir.com/#dashboards"><img src="dashboards.svg" width="100%" alt="Zomato, OTT, hospital, cricket, Instamart, car sales and health dashboards"></a>
+
 
 | Dashboard | What it shows | Links |
 | :-- | :-- | :-- |
@@ -55,6 +53,6 @@ An Excel add-in for Excel operators, MIS executives and data analysts. I work on
 
 ## Tools I use
 
-`Excel` &nbsp; `Power BI` &nbsp; `DAX` &nbsp; `Power Query` &nbsp; `SQL` &nbsp; `Python` &nbsp; `MS Office + AI`
+<img src="tools.svg" width="100%" alt="Excel, Power BI, Power Query, SQL, Python, MS Office and AI">
 
-Need an Excel automation or a tool? [Send me a message](https://dataanalystsachin.github.io/sachinjangir.com/#contact).
+<a href="https://dataanalystsachin.github.io/sachinjangir.com/#contact"><img src="contact.svg" width="100%" alt="Need an Excel automation or a tool? Send me a message"></a>
