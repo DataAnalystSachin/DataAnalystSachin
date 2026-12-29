@@ -7,7 +7,7 @@
 
 I'm from Rajasthan, India, and I turn repetitive Excel work into one-click tools.
 
-**[Portfolio](https://dataanalystsachin.github.io/sachinjangir.com/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/sachin67/)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/sachinjangir6758)**
+**[Portfolio](https://dataanalystsachin.github.io/sachinjangir.com/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/sachinjangirdev/)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/sachinjangir6758)**
 
 ## XLBooster
 
